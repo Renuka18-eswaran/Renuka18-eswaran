@@ -7,9 +7,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EAE76&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Code;Building+with+Java+%26+Spring+Boot;Turning+Ideas+Into+Applications;Learn.+Build.+Evolve." />
 
-[Portfolio](https://renuka18-eswaran.github.io/My-Portfolio/) •
-[LinkedIn](https://linkedin.com/in/renuka-eswaran-723739322) •
-[GitHub](https://github.com/Renuka18-eswaran)
+<a href="https://renuka18-eswaran.github.io/My-Portfolio/">Portfolio</a> •
+<a href="https://linkedin.com/in/renuka-eswaran-723739322">LinkedIn</a> •
+<a href="mailto:renukaeswaran18@gmail.com">Email</a>
 
 </div>
 
@@ -31,7 +31,7 @@ I enjoy understanding how things work, experimenting with technologies, and tran
 
 <div align="center">
 
-**Languages**
+**Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=java,python,c" />
 
@@ -39,13 +39,13 @@ I enjoy understanding how things work, experimenting with technologies, and tran
 
 <img src="https://skillicons.dev/icons?i=spring,react,postgres" />
 
-**Tools**
+**Tools & Development Environment**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
 
 </div>
 
-- **Technical Concepts:** OOP, CRUD Operations, API Integration
+- **Technical Concepts:** Object-Oriented Programming, CRUD Operations, API Integration
 - **AI Technologies:** Prompt Engineering, Generative AI Tools
 - **Strengths:** Self-Learning, Problem-Solving, Logical Thinking, Adaptability, Team Collaboration
 
@@ -53,11 +53,13 @@ I enjoy understanding how things work, experimenting with technologies, and tran
 
 <h2><font color="#9B72CF">🎓 The Learning Chapters</font></h2>
 
-**B.E. – Electronics and Communication Engineering**  
+**B.E. – Electronics and Communication Engineering**
+
 AVS Engineering College, Salem  
 2023–2027 | CGPA: 8.36 (up to VI Semester)
 
-**Higher Secondary Certificate**  
+**Higher Secondary Certificate (HSC)**
+
 Government Girls Higher Secondary School, Thiruchengode  
 2022–2023 | 82%
 
@@ -66,6 +68,7 @@ Government Girls Higher Secondary School, Thiruchengode
 <h2><font color="#E58A45">💼 Where Learning Meets Experience</font></h2>
 
 ### Java Developer Intern – Infosys Springboard
+
 *June 2026 – August 2026*
 
 - Developed backend modules and RESTful APIs using Java and Spring Boot.
@@ -73,10 +76,11 @@ Government Girls Higher Secondary School, Thiruchengode
 - Collaborated on application development using Agile practices.
 
 ### Python Developer Intern – Codec Technologies Ltd
+
 *June 2026 – July 2026*
 
 - Developed, tested, and debugged Python modules and scripts.
-- Applied Object-Oriented Programming concepts.
+- Applied Object-Oriented Programming concepts in development tasks.
 
 ---
 
@@ -88,7 +92,7 @@ Government Girls Higher Secondary School, Thiruchengode
 
 A web-based farm management platform designed to support farm operations, irrigation scheduling, and inventory management.
 
-[Explore FarmVerse →](https://github.com/Renuka18-eswaran/farmVerseApplication)
+🔗 [Explore FarmVerse](https://github.com/Renuka18-eswaran/farmVerseApplication)
 
 ### 🎙️ Offline AI Voice Translator
 
@@ -96,7 +100,7 @@ A web-based farm management platform designed to support farm operations, irriga
 
 An offline voice translation application integrating speech recognition, multilingual translation, and text-to-speech processing.
 
-[Explore Voice Translator →](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
+🔗 [Explore Offline AI Voice Translator](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
 
 ---
 
@@ -112,18 +116,18 @@ An offline voice translation application integrating speech recognition, multili
 
 <h2><font color="#20A39E">🌻 More Than Just Code</font></h2>
 
-- Curiosity to explore new technologies.
-- Enjoy learning independently and continuously.
-- Interest in solving problems through logical thinking.
-- Creativity in building practical applications.
+- **Curiosity:** Exploring how technologies work behind the scenes.
+- **Self-Learning:** Improving through consistent practice.
+- **Problem-Solving:** Breaking complex problems into smaller steps.
+- **Creativity:** Finding interesting ways to approach and build solutions.
 
 ---
 
-<h2><font color="#2EAE76">🐍 My Coding Footprints</font></h2>
+<h2><font color="#2EAE76">🌿 Every Commit Tells a Story</font></h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 
 </div>
 
@@ -138,11 +142,11 @@ An offline voice translation application integrating speech recognition, multili
 </a>
 
 <a href="https://linkedin.com/in/renuka-eswaran-723739322">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://renuka18-eswaran.github.io/My-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-2EAE76?style=for-the-badge&logo=google-chrome" />
+<img src="https://img.shields.io/badge/Portfolio-Discover%20More-2EAE76?style=for-the-badge&logo=google-chrome" />
 </a>
 
 </div>
