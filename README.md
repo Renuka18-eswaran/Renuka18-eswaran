@@ -1,45 +1,47 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Renuka E
+# RENUKA E.
 
-### Aspiring Software Engineer | Java Developer
+### `Aspiring Software Engineer` · `Java Developer`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EAE76&center=true&vCenter=true&width=600&lines=Java+Developer+in+Progress;Spring+Boot+Enthusiast;Learning+by+Building;Turning+Ideas+into+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=2EAE76&center=true&vCenter=true&width=650&lines=Exploring+the+Art+of+Programming;Building+with+Java+%26+Spring+Boot;Turning+Ideas+into+Code;Learning+Something+New+Every+Day" />
 
-<p>
-  <a href="https://renuka18-eswaran.github.io/My-Portfolio/">Portfolio</a> •
-  <a href="https://linkedin.com/in/renuka-eswaran-723739322">LinkedIn</a> •
-  <a href="mailto:renukaeswaran18@gmail.com">Email</a>
-</p>
+**[Portfolio](https://renuka18-eswaran.github.io/My-Portfolio/)**
+·
+**[LinkedIn](https://linkedin.com/in/renuka-eswaran-723739322)**
+·
+**[Email](mailto:renukaeswaran18@gmail.com)**
 
 </div>
 
 ---
 
-## 🌱 About Me
+## ✦ A Little About Me
 
-- 🎓 B.E. Electronics and Communication Engineering student at AVS Engineering College.
-- 💻 Interested in Java development, backend technologies, and software engineering.
-- 🚀 Building projects using Java, Spring Boot, Python, and React.js.
-- 🧠 Passionate about learning new technologies and solving problems.
-- ✨ Believe in learning by building and improving every day.
+I see programming as a space where curiosity meets creativity.
+
+I'm an Electronics and Communication Engineering student exploring the world of software development, with a growing interest in Java and backend engineering.
+
+I enjoy understanding how things work, experimenting with new technologies, and transforming concepts into practical applications. For me, every project is an opportunity to learn something deeper and build something better.
+
+**My approach:** Understand the logic. Write the code. Learn from the process. Improve with every build.
 
 ---
 
-## 💻 Tech Stack
+## ⚙️ Technologies I Work With
 
 <div align="center">
 
-### Programming Languages
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=java,python,c" />
 
-### Frameworks & Technologies
+**Frameworks & Development**
 
 <img src="https://skillicons.dev/icons?i=spring,react,postgres" />
 
-### Tools
+**Tools & Environment**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
 
@@ -49,53 +51,55 @@
 
 ## 🎓 Education
 
-| Qualification | Institution | Year | Score |
-|---|---|---|---|
-| B.E. Electronics & Communication Engineering | AVS Engineering College, Salem | 2023–2027 | 8.36 CGPA* |
-| HSC | Government Girls Higher Secondary School, Thiruchengode | 2022–2023 | 82% |
+**B.E. – Electronics and Communication Engineering**  
+AVS Engineering College, Salem | 2023–2027  
+CGPA: 8.36 (up to VI Semester)
 
-*CGPA up to VI Semester.*
+**Higher Secondary Certificate**  
+Government Girls Higher Secondary School, Thiruchengode | 2022–2023  
+Percentage: 82%
 
 ---
 
 ## 💼 Internship Experience
 
-**Java Developer Intern – Infosys Springboard**  
+**Java Developer Intern | Infosys Springboard**  
 *June 2026 – August 2026*
 
 - Developed backend modules and RESTful APIs using Java and Spring Boot.
 - Integrated React.js components with backend services and PostgreSQL.
-- Collaborated on development activities using Agile practices.
+- Worked collaboratively on application development using Agile practices.
 
-**Python Developer Intern – Codec Technologies Ltd**  
+**Python Developer Intern | Codec Technologies Ltd**  
 *June 2026 – July 2026*
 
 - Developed, tested, and debugged Python modules and scripts.
-- Applied Object-Oriented Programming concepts.
+- Applied Object-Oriented Programming concepts in development tasks.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I've Built
 
-### 🌾 FarmVerse – Precision Agriculture Management Platform
+### 🌱 FarmVerse
+**Precision Agriculture Management Platform**
 
-**Tech:** Java | Spring Boot | React.js | PostgreSQL
+`Java` `Spring Boot` `React.js` `PostgreSQL`
 
-A web-based farm management platform with REST API integration for farm operations, irrigation scheduling, and inventory management.
+A web-based platform designed to support farm operations through digital farm management, irrigation scheduling, and inventory management.
 
-🔗 [View Project](https://github.com/Renuka18-eswaran/farmVerseApplication)
+→ [Explore Project](https://github.com/Renuka18-eswaran/farmVerseApplication)
 
 ### 🎙️ Offline AI Voice Translator
 
-**Tech:** Python | Whisper AI | CustomTkinter | Speech Recognition
+`Python` `Whisper AI` `CustomTkinter` `Speech Recognition`
 
-An offline voice translation application integrating speech recognition, multilingual translation, and text-to-speech processing.
+An offline voice translation application combining speech recognition, multilingual translation, and text-to-speech processing.
 
-🔗 [View Project](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
+→ [Explore Project](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
 
 ---
 
-## 📜 Courses & Certifications
+## 📚 Learning Journey
 
 - Java Programming – New Leaf Ins Pvt Ltd
 - Python Programming – Infosys Springboard
@@ -105,52 +109,39 @@ An offline voice translation application integrating speech recognition, multili
 
 ---
 
-## 📊 GitHub Statistics
+## ✨ Beyond the Code
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Renuka18-eswaran&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renuka18-eswaran&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Renuka18-eswaran&theme=tokyonight&hide_border=true" />
-
-</div>
+- **Curiosity:** I enjoy exploring how technologies work behind the scenes.
+- **Self-learning:** I believe consistent learning creates meaningful progress.
+- **Problem-solving:** I like breaking complex problems into smaller, understandable steps.
+- **Creativity:** I enjoy finding interesting ways to approach and build solutions.
 
 ---
 
-## 🐍 Contribution Snake
+## 🌐 Find Me Here
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/renuka-eswaran-723739322">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
 
 <a href="https://github.com/Renuka18-eswaran">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://linkedin.com/in/renuka-eswaran-723739322">
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://renuka18-eswaran.github.io/My-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=google-chrome" />
+<img src="https://img.shields.io/badge/Portfolio-Discover%20More-2EAE76?style=for-the-badge&logo=google-chrome" />
 </a>
 
 </div>
 
+---
+
 <div align="center">
 
-### ✨ "Code. Create. Learn. Repeat."
+### `Think → Build → Learn → Evolve`
 
-<img src="https://komarev.com/ghpvc/?username=Renuka18-eswaran&style=flat-square&color=2EAE76" alt="Profile views" />
+*Still exploring. Always building. Never done learning.*
 
 </div>
