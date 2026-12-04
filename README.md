@@ -1,37 +1,37 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=2EAE76&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Renuka+E.;Aspiring+Software+Engineer;Java+Developer+in+Progress" />
+# RENUKA E.
 
-### <span style="color:#D4A72C;">Building Ideas Into Reality</span>
+### Aspiring Software Engineer | Java Developer
 
-<p>
-  <a href="https://renuka18-eswaran.github.io/My-Portfolio/">Portfolio</a> •
-  <a href="https://linkedin.com/in/renuka-eswaran-723739322">LinkedIn</a> •
-  <a href="mailto:renukaeswaran18@gmail.com">Email</a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2EAE76&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+Code;Building+with+Java+%26+Spring+Boot;Turning+Ideas+Into+Applications;Learn.+Build.+Evolve." />
+
+[Portfolio](https://renuka18-eswaran.github.io/My-Portfolio/) •
+[LinkedIn](https://linkedin.com/in/renuka-eswaran-723739322) •
+[GitHub](https://github.com/Renuka18-eswaran)
 
 </div>
 
 ---
 
-<h2><span style="color:#2EAE76;">✦ About Me</span></h2>
+<h2><font color="#2EAE76">✦ The Person Behind the Code</font></h2>
 
 I see programming as a space where curiosity meets creativity.
 
-I'm an Electronics and Communication Engineering student exploring the world of software development, with a growing interest in Java and backend engineering.
+I'm an Electronics and Communication Engineering student exploring software development, with a growing interest in Java and backend engineering.
 
-I enjoy understanding how things work, experimenting with new technologies, and transforming concepts into practical applications. Every project gives me an opportunity to learn something deeper and build something better.
+I enjoy understanding how things work, experimenting with technologies, and transforming concepts into practical applications.
 
-**My approach:** Understand the logic. Write the code. Learn from the process. Improve with every build.
+**My philosophy:** Every line of code is a new lesson, every project is a new possibility, and every challenge is a reason to grow.
 
 ---
 
-<h2><span style="color:#D4A72C;">⚙️ Technical Skills</span></h2>
+<h2><font color="#D4A72C">⚡ My Coding Arsenal</font></h2>
 
 <div align="center">
 
-**Programming Languages**
+**Languages**
 
 <img src="https://skillicons.dev/icons?i=java,python,c" />
 
@@ -39,7 +39,7 @@ I enjoy understanding how things work, experimenting with new technologies, and 
 
 <img src="https://skillicons.dev/icons?i=spring,react,postgres" />
 
-**Tools & Development Environment**
+**Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,postman" />
 
@@ -47,62 +47,60 @@ I enjoy understanding how things work, experimenting with new technologies, and 
 
 - **Technical Concepts:** OOP, CRUD Operations, API Integration
 - **AI Technologies:** Prompt Engineering, Generative AI Tools
-- **Soft Skills:** Self-Learning, Problem-Solving, Logical Thinking, Adaptability, Team Collaboration
+- **Strengths:** Self-Learning, Problem-Solving, Logical Thinking, Adaptability, Team Collaboration
 
 ---
 
-<h2><span style="color:#9B72CF;">🎓 Education</span></h2>
+<h2><font color="#9B72CF">🎓 The Learning Chapters</font></h2>
 
 **B.E. – Electronics and Communication Engineering**  
 AVS Engineering College, Salem  
 2023–2027 | CGPA: 8.36 (up to VI Semester)
 
-**Higher Secondary Certificate (HSC)**  
+**Higher Secondary Certificate**  
 Government Girls Higher Secondary School, Thiruchengode  
 2022–2023 | 82%
 
 ---
 
-<h2><span style="color:#E58A45;">💼 Internship Experience</span></h2>
+<h2><font color="#E58A45">💼 Where Learning Meets Experience</font></h2>
 
-### <span style="color:#E58A45;">Java Developer Intern – Infosys Springboard</span>
-
+### Java Developer Intern – Infosys Springboard
 *June 2026 – August 2026*
 
 - Developed backend modules and RESTful APIs using Java and Spring Boot.
 - Integrated React.js components with backend services and PostgreSQL.
 - Collaborated on application development using Agile practices.
 
-### <span style="color:#E58A45;">Python Developer Intern – Codec Technologies Ltd</span>
-
+### Python Developer Intern – Codec Technologies Ltd
 *June 2026 – July 2026*
 
 - Developed, tested, and debugged Python modules and scripts.
-- Applied Object-Oriented Programming concepts in development tasks.
+- Applied Object-Oriented Programming concepts.
 
 ---
 
-<h2><span style="color:#3B9DDD;">🚀 Projects</span></h2>
+<h2><font color="#3B9DDD">🚀 Things I've Brought to Life</font></h2>
 
-### <span style="color:#3B9DDD;">🌱 FarmVerse – Precision Agriculture Management Platform</span>
+### 🌱 FarmVerse – Precision Agriculture Management Platform
 
 `Java` `Spring Boot` `React.js` `PostgreSQL`
 
-A web-based farm management platform designed to support farm operations through digital farm management, irrigation scheduling, and inventory management.
+A web-based farm management platform designed to support farm operations, irrigation scheduling, and inventory management.
 
-🔗 **[Explore FarmVerse](https://github.com/Renuka18-eswaran/farmVerseApplication)**
+[Explore FarmVerse →](https://github.com/Renuka18-eswaran/farmVerseApplication)
 
-### <span style="color:#3B9DDD;">🎙️ Offline AI Voice Translator</span>
+### 🎙️ Offline AI Voice Translator
 
 `Python` `Whisper AI` `CustomTkinter` `Speech Recognition`
 
 An offline voice translation application integrating speech recognition, multilingual translation, and text-to-speech processing.
 
-🔗 **[Explore Offline AI Voice Translator](https://github.com/Renuka18-eswaran/offline_voiceTransalator)**
+[Explore Voice Translator →](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
 
 ---
 
-<h2><span style="color:#C77DCE;">📚 Courses & Certifications</span></h2>
+<h2><font color="#C77DCE">📜 Knowledge I've Collected</font></h2>
 
 - Java Programming – New Leaf Ins Pvt Ltd
 - Python Programming – Infosys Springboard
@@ -112,16 +110,16 @@ An offline voice translation application integrating speech recognition, multili
 
 ---
 
-<h2><span style="color:#D4A72C;">🌻 Beyond the Code</span></h2>
+<h2><font color="#20A39E">🌻 More Than Just Code</font></h2>
 
-- **Curiosity:** Exploring how technologies work behind the scenes.
-- **Self-Learning:** Improving through consistent practice.
-- **Problem-Solving:** Breaking complex problems into smaller steps.
-- **Creativity:** Finding interesting ways to approach and build solutions.
+- Curiosity to explore new technologies.
+- Enjoy learning independently and continuously.
+- Interest in solving problems through logical thinking.
+- Creativity in building practical applications.
 
 ---
 
-<h2><span style="color:#2EAE76;">🐍 Contribution Journey</span></h2>
+<h2><font color="#2EAE76">🐍 My Coding Footprints</font></h2>
 
 <div align="center">
 
@@ -131,7 +129,7 @@ An offline voice translation application integrating speech recognition, multili
 
 ---
 
-<h2><span style="color:#9B72CF;">🌐 Let's Connect</span></h2>
+<h2><font color="#9B72CF">🌐 Let's Connect & Create</font></h2>
 
 <div align="center">
 
@@ -140,19 +138,17 @@ An offline voice translation application integrating speech recognition, multili
 </a>
 
 <a href="https://linkedin.com/in/renuka-eswaran-723739322">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 <a href="https://renuka18-eswaran.github.io/My-Portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-Discover%20More-2EAE76?style=for-the-badge&logo=google-chrome" />
+<img src="https://img.shields.io/badge/Portfolio-Visit-2EAE76?style=for-the-badge&logo=google-chrome" />
 </a>
 
 </div>
 
 <div align="center">
 
-### <span style="color:#D4A72C;">Think → Build → Learn → Evolve</span>
-
-*Still exploring. Always building. Never done learning.*
+### ✨ Learn with curiosity. Build with purpose. Grow with every line.
 
 </div>
