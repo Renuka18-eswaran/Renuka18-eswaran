@@ -1,154 +1,80 @@
-<div align="center">
 
-# 👋 Hi, I'm Renuka Eswaran
+# Renuka E
 
-### Software Engineering Student | Java | Python | Embedded Systems & IoT
+### Aspiring Software Engineer | Java Developer
 
-**Building scalable software, intelligent embedded solutions, and continuously learning modern technologies.**
+Welcome to my GitHub profile! 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&center=true&vCenter=true&width=900&lines=Software+Engineering+Student;Full+Stack+Developer;Java+Developer;Python+Developer;Spring+Boot+Developer;React+Developer;Embedded+Systems+%26+IoT;Always+Learning+New+Technologies"/>
+I am an Electronics and Communication Engineering student interested in software development, Java programming, backend technologies, and building practical applications. I enjoy exploring new technologies and turning ideas into working solutions.
 
-<br>
+## 💻 Technical Skills
 
+- **Programming Languages:** Java, Python, C
+- **Frameworks & Technologies:** Spring Boot, RESTful APIs, React.js
+- **Tools:** Git, GitHub, Eclipse IDE, Visual Studio Code, Postman, PostgreSQL
+- **Technical Concepts:** Object-Oriented Programming (OOP), CRUD Operations, API Integration
+- **AI Technologies:** Prompt Engineering, Generative AI Tools
+- **Soft Skills:** Self-Learning, Problem-Solving, Logical Thinking, Adaptability, Team Collaboration
 
-</div>
+## 🎓 Education
 
----
+**B.E. – Electronics and Communication Engineering**  
+AVS Engineering College, Salem  
+2023 – 2027 | CGPA: 8.36 (up to VI Semester)
 
-# 👨‍💻 About Me
+**Higher Secondary Certificate (HSC)**  
+Government Girls Higher Secondary School, Thiruchengode  
+2022 – 2023 | 82%
 
-I am a Software Engineering student passionate about building modern software applications and intelligent embedded solutions. I enjoy developing full-stack web applications, backend services, AI-powered tools, and IoT-based systems while continuously improving my problem-solving and software engineering skills.
+## 💼 Internship Experience
 
----
+**Java Developer Intern – Infosys Springboard Virtual Internship**  
+June 2026 – August 2026
 
-# 💼 Internship Experience
+- Developed backend modules and RESTful APIs using Java and Spring Boot.
+- Integrated React.js components with backend services and PostgreSQL.
+- Contributed to collaborative development following Agile methodologies.
 
-## Software Development Intern
+**Python Developer Intern – Codec Technologies Ltd**  
+June 2026 – July 2026
 
-**Infosys Springboard – FarmVerse Precision Agriculture Management Platform**
+- Developed, tested, and debugged Python modules and scripts using Object-Oriented Programming principles.
 
-### Tech Stack
+## 🚀 Technical Projects
 
-- Java
-- Spring Boot
-- React
-- PostgreSQL
-- REST APIs
-- Git & GitHub
+### 1. FarmVerse – Precision Agriculture Management Platform
 
-### Responsibilities
+**Technologies:** Java, Spring Boot, React.js, PostgreSQL
 
-- Developed frontend modules using React.
-- Built backend functionalities using Spring Boot.
-- Integrated PostgreSQL database operations.
-- Developed RESTful APIs.
-- Performed debugging, testing, and feature enhancement.
-- Collaborated using Git and GitHub.
+- Developed a web-based farm management platform.
+- Integrated RESTful APIs for farm operations, irrigation scheduling, and inventory management.
 
----
+**Project:** [View on GitHub](https://github.com/Renuka18-eswaran/farmVerseApplication)
 
-# 💻 Technical Skills
+### 2. Offline AI Voice Translator
 
-## 🖥️ Software
+**Technologies:** Python, Whisper AI, CustomTkinter, Speech Recognition
 
-- Java
-- Python
-- C
-- React.js
-- Spring Boot
-- REST APIs
-- PostgreSQL
-- MySQL
+- Developed an offline voice translation application.
+- Integrated speech recognition, multilingual translation, and text-to-speech processing.
 
----
+**Project:** [View on GitHub](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
 
-## ⚙️ Hardware
+## 📜 Courses & Trainings
 
-- Embedded Systems
-- Internet of Things (IoT)
-- Tinkercad Circuit Simulation
+- Java Programming – New Leaf Ins Pvt Ltd
+- Python Programming – Infosys Springboard
+- Generative AI Workshop – Gen-AI Tech Networks
+- UI Development Training – ICT Academy
+- Introduction to Industry 4.0 and Industrial Internet of Things – NPTEL (Elite, 73%)
 
----
+## 🌐 Connect With Me
 
-## 🛠️ Tools & Platforms
-
-- Git
-- GitHub
-- Visual Studio Code
-- Eclipse IDE
-- PostgreSQL
-- Tinkercad
-
+- **Portfolio:** [My Portfolio](https://renuka18-eswaran.github.io/My-Portfolio/)
+- **LinkedIn:** [Connect with me](https://linkedin.com/in/renuka-eswaran-723739322)
+- **GitHub:** [Renuka18-eswaran](https://github.com/Renuka18-eswaran)
+- **Email:** renukaeswaran18@gmail.com
 
 ---
 
-## 📚 Core Concepts
-
-- Object-Oriented Programming (OOP)
-- Software Development Life Cycle (SDLC)
-- Database Management Systems (DBMS)
-- RESTful API Development
-- Problem Solving
-- Debugging & Testing
-- Version Control
-- Responsive Web Design
-
----
-
-# 🚀 Featured Projects
-
-## 🌾 FarmVerse
-
-A Precision Agriculture Management Platform developed using **Spring Boot**, **React**, and **PostgreSQL** to simplify farm and crop management through a modern web application.
-
----
-
-## 🎙️ Offline AI Voice Translator
-
-An AI-powered desktop application developed using **Python** that performs offline speech recognition, multilingual translation, and text-to-speech.
-
----
-
-## 🌐 Personal Portfolio
-
-A responsive personal portfolio showcasing my projects, technical skills, certifications, internship experience, and achievements.
-
----
-
-# 🌱 Currently Learning
-
-- Advanced Java
-- Spring Boot
-- React.js
-- Python for AI Applications
-- System Design
-- Microservices
-- Cloud Fundamentals
-
----
-
-# 🎯 Career Objective
-
-To build a successful career as a Software Engineer by creating efficient, scalable, and innovative software solutions while continuously expanding my expertise in software engineering, embedded systems, and emerging technologies.
-
----
-
-# 🌐 Connect With Me
-
-📧 Email: **renukaeswaran18@gmail.com**
-
-💻 GitHub: **https://github.com/Renuka18-eswaran**
-
-🌐 Portfolio: **https://renuka18-eswaran.github.io/My-Portfolio/**
-
----
-
-<div align="center">
-
-## 💡 Developer Philosophy
-
-> **"Code with purpose, build with passion, and never stop learning."**
-
-⭐ **Thank you for visiting my GitHub profile!**
-
-</div>
+*Learning, building, and growing through technology. ✨*
