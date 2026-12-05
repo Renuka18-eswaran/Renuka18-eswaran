@@ -123,6 +123,15 @@ An offline voice translation application integrating speech recognition, multili
 
 ---
 
+<h2><font color="#2EAE76">🌿 Every Commit Tells a Story</font></h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+
+</div>
+
+---
 
 <h2><font color="#9B72CF">🌐 Let's Connect & Create</font></h2>
 
