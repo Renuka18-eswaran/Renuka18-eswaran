@@ -127,7 +127,14 @@ An offline voice translation application integrating speech recognition, multili
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/Renuka18-eswaran/Renuka18-eswaran/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
