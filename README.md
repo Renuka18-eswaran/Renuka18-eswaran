@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # RENUKA E.
 
@@ -69,7 +68,7 @@ Government Girls Higher Secondary School, Thiruchengode
 
 ### Java Developer Intern – Infosys Springboard
 
-*June 2026 – August 2026*
+*July 2026 – September 2026*
 
 - Developed backend modules and RESTful APIs using Java and Spring Boot.
 - Integrated React.js components with backend services and PostgreSQL.
@@ -86,11 +85,28 @@ Government Girls Higher Secondary School, Thiruchengode
 
 <h2><font color="#3B9DDD">🚀 Things I've Brought to Life</font></h2>
 
+### 🥛 DairyConnect – Dairy Business Management System
+
+`Java` `Spring Boot` `React.js` `PostgreSQL` `JWT` `Tailwind CSS`
+
+A real-world full-stack dairy business management application developed to digitize daily operations, including shop management, product tracking, daily deliveries, payment processing, shop-wise ledgers, outstanding balances, and financial reporting.
+
+- Developed backend services using Java and Spring Boot.
+- Built React.js interfaces for managing shops, products, deliveries, and payments.
+- Integrated PostgreSQL for storing business transactions and records.
+- Implemented JWT-based admin authentication and ledger management.
+
+🔗 [Live Demo – DairyConnect](https://dairyconnect-frontend.onrender.com)
+
 ### 🌱 FarmVerse – Precision Agriculture Management Platform
 
 `Java` `Spring Boot` `React.js` `PostgreSQL`
 
 A web-based farm management platform designed to support farm operations, irrigation scheduling, and inventory management.
+
+- Developed backend REST APIs using Java and Spring Boot.
+- Built React.js frontend components integrated with backend APIs.
+- Tested REST API endpoints using Postman.
 
 🔗 [Explore FarmVerse](https://github.com/Renuka18-eswaran/farmVerseApplication)
 
@@ -99,6 +115,10 @@ A web-based farm management platform designed to support farm operations, irriga
 `Python` `Whisper AI` `CustomTkinter` `Speech Recognition`
 
 An offline voice translation application integrating speech recognition, multilingual translation, and text-to-speech processing.
+
+- Built a desktop application using Python and CustomTkinter.
+- Implemented offline speech-to-text and multilingual translation.
+- Integrated text-to-speech for translated output.
 
 🔗 [Explore Offline AI Voice Translator](https://github.com/Renuka18-eswaran/offline_voiceTransalator)
 
